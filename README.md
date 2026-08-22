@@ -1,34 +1,9 @@
-im sorry.
-
 # LIBREVUAN IS CURRENTLY UNMAINTANED!
-i cant do it solo, but, i can do it in team
-#letsmakelibrevuanstillalive!
+Please migrate to the new project, which is the successor to librevuan! > https://github.com/ziparchive1/Xapphire
 
-# PLEASE CHECK README FOR INSTALL! 
-sudo password = librevuan
-Use "Install Debian" NOT "Install system"
-BUGS TO ISSUES!
-Wallpapers on /home/"uname"/wallpapers
-wallpapers is experemental, so manual
-# LibreVuan
-Librevuan: simple devuan
+wanna devuan? go to :
+MiyoLinux: https://sourceforge.net/p/miyolinux/wiki/Home/
 
-Project: LibreVuan
-A Linux distribution based on devuan 
+the idea of librevuan has been destroyed by devuan architecture, thank you all!
 
-Complete removal of systemd: Full transition to an alternative init system.
-
-Goodbye Xorg: Complete rejection of legacy Xorg in favor of the modern Xlibre display server.
-
-No GNOME or Cinnamon: We are moving away from heavy desktop environments.
-
-Wayland Stance: We lean negative towards Wayland, but it will not be hard-blocked in the system. That is what Linux freedom is all about.
-
-Target Audience: make devuan simple 4beginners
-
-Infrastructure: Official GitHub organization and Discord server for the community.
-
-Out-of-the-box Flatpak: Built-in Flatpak support for seamless app installation.
-
-Lets make devuan simple!!
-"lets make X great again!"
+discord: m1rxx11org
